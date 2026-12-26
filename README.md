@@ -54,6 +54,8 @@ Inspired from: [https://github.com/sindresorhus/awesome](https://github.com/sind
 ## Java
 - [mvnrepository](https://mvnrepository.com/) - maven references to libraries
 
+- [www.baeldung.com](https://www.baeldung.com) - the reference for a lot of stuff...
+
 - [rest-assured](https://github.com/rest-assured/rest-assured/wiki/Usage) - REST Api Testing
 
 - [citrusframework](http://www.citrusframework.org/) - Automated integration tests for message protocols and data formats!
@@ -84,6 +86,10 @@ Inspired from: [https://github.com/sindresorhus/awesome](https://github.com/sind
 - https://gatling.io/ - Open-Source Load & Performance Testing Tool For Web Applications
 
 - https://www.jooq.org/ - jOOQ generates Java code from your database and lets you build type safe SQL queries through its fluent API.
+
+- https://techoral.com/java.html- All about Java...
+
+- https://techoral.com/java/java-architecture-patterns.html - I could not find this page when entering the top level domain, no breadcrumb path; that's why it is extra listed.
 
 ## Unix
 - [https://help.ubuntu.com/community/SSH/OpenSSH/Keys]() - Server securing via SSH
